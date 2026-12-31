@@ -122,6 +122,7 @@ wheels Wheels[MAX_WHEELS] = {
   { VIPER9602_friendly_name, viper9602wheel, 1.0, 240, 720},
   { thirty_six_minus_two_with_second_trigger_friendly_name, thirty_six_minus_two_with_second_trigger, 0.6, 144, 720 },
   { GM_40_Tooth_Trans_OSS_friendly_name, GM40toothOSS, 1.0, 80, 360 },
+  { mx5_nb_cam_thirty_six_minus_two_friendly_name, mx5_nb_cam_thirty_six_minus_two, 0.6, 144, 720 },
 };
 
 /* Initialization */

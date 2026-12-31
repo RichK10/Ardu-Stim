@@ -137,6 +137,7 @@
    VIPER_96_02, // Dodge Viper 1996-2002 wheel pattern
    THIRTY_SIX_MINUS_TWO_WITH_ONE_CAM, // 36-2 with  1 tooth cam - 2jz-gte VVTI crank pulley + non-vvti cam
    GM_40_OSS, // GM 40 tooth wheel no skips for transmission OSS simulation
+   MX5_NB_CAM_36_2, // MX-5 NB cam + 36-2 crank (aftermarket 36-2 MX-5 trigger wheel)
 
    MAX_WHEELS,
  }WheelType;
@@ -205,6 +206,7 @@
  const char BMW_N20_friendly_name[] PROGMEM = "BMW N20";
  const char VIPER9602_friendly_name[] PROGMEM = "Dodge Viper V10 1996-2002";
  const char thirty_six_minus_two_with_second_trigger_friendly_name[] PROGMEM = "36-2 with 1 tooth cam";
+ const char mx5_nb_cam_thirty_six_minus_two_friendly_name[] PROGMEM = "MX5 NB cam with 36-2 crank";
  const char GM_40_Tooth_Trans_OSS_friendly_name[] PROGMEM = "GM 40 tooth OSS wheel for Transmissions";
 
  /* Very simple 50% duty cycle */
@@ -1543,6 +1545,25 @@
       1,0,1,0,1,0,1,0,1,0, // Teeth 26-30
       1,0,1,0,1,0,1,0,1,0, // Teeth 31-35
       1,0,1,0,1,0,1,0,1,0, // Teeth 36-40
+   };
+
+/* MX-5 NB cam (teeth as Miata 99-05) + 36-2 crank (aftermarket MX-5 36-2 trigger wheel).
+ * 5 deg steps over 720 deg, 5 deg high / 5 deg low teeth, teeth 35-36 missing.
+ * Crank gap starts at 340 deg: placeholder, set to match the measured wheel position vs TDC. */
+ const unsigned char mx5_nb_cam_thirty_six_minus_two[] PROGMEM =
+   { //Split into 5 degree blocks (12 per line)
+      1,0,1,0,1,0,3,2,1,0,1,0, //0-60
+      1,0,1,0,1,0,1,0,1,0,1,0, //60-120
+      1,0,1,0,1,0,1,0,1,0,1,0, //120-180
+      1,0,1,0,1,0,1,0,1,0,1,0, //180-240
+      1,0,1,0,1,0,1,0,1,0,1,0, //240-300
+      1,0,1,0,1,0,1,0,0,0,0,0, //300-360
+      1,0,3,2,1,0,3,2,1,0,1,0, //360-420
+      1,0,1,0,1,0,1,0,1,0,1,0, //420-480
+      1,0,1,0,1,0,1,0,1,0,1,0, //480-540
+      1,0,1,0,1,0,1,0,1,0,1,0, //540-600
+      1,0,1,0,1,0,1,0,1,0,1,0, //600-660
+      1,0,1,0,1,0,1,0,0,0,0,0  //660-720
    };
 
 #endif
