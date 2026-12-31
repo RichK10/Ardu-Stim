@@ -1549,17 +1549,17 @@
 
 /* MX-5 NB cam (teeth as Miata 99-05) + 36-2 crank (aftermarket MX-5 36-2 trigger wheel).
  * 5 deg steps over 720 deg, 5 deg high / 5 deg low teeth, teeth 35-36 missing.
- * Crank gap starts at 70 deg: tooth 1 at 90 deg BTDC (TDC at 180 deg), assumed until measured. */
+ * Crank gap starts at 10 deg: tooth 1 at 150 deg BTDC (TDC at 180 deg), assumed until measured. */
  const unsigned char mx5_nb_cam_thirty_six_minus_two[] PROGMEM =
    { //Split into 5 degree blocks (12 per line)
-      1,0,1,0,1,0,3,2,1,0,1,0, //0-60
-      1,0,0,0,0,0,1,0,1,0,1,0, //60-120
+      1,0,0,0,0,0,3,2,1,0,1,0, //0-60
+      1,0,1,0,1,0,1,0,1,0,1,0, //60-120
       1,0,1,0,1,0,1,0,1,0,1,0, //120-180
       1,0,1,0,1,0,1,0,1,0,1,0, //180-240
       1,0,1,0,1,0,1,0,1,0,1,0, //240-300
       1,0,1,0,1,0,1,0,1,0,1,0, //300-360
-      1,0,3,2,1,0,3,2,1,0,1,0, //360-420
-      1,0,0,0,0,0,1,0,1,0,1,0, //420-480
+      1,0,2,2,0,0,3,2,1,0,1,0, //360-420
+      1,0,1,0,1,0,1,0,1,0,1,0, //420-480
       1,0,1,0,1,0,1,0,1,0,1,0, //480-540
       1,0,1,0,1,0,1,0,1,0,1,0, //540-600
       1,0,1,0,1,0,1,0,1,0,1,0, //600-660
